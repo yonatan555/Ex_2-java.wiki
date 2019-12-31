@@ -5,7 +5,11 @@ EdgeData implements the edge_data interface , the class include in it 5 fildes i
 
 ## functions
 get src and dest of the edge  .
+
 get weight - return the weight of the edge . 
+
 get and set info - return the metadata  , and set it a new.
+
 get and set tag.
+
 copy  - return a new copy of the object according to Edge we wanna to duplicate
