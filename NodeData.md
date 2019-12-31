@@ -6,9 +6,10 @@ The most basic class it our project is NodeData ,  that include in it ,5 fildes 
 and constructors.
 
 ## 
-functions  : * get key: -return the uniqe id that relative to the specific Node .
-*              get and set Location- return and set new point3D of the Node.
-*              get and set weight - return and set weight value to Node.
-*              get and set info - return and set ,an info , our info is used to get the previous node
-*              get and set tag - return and set tag. we used it for the gui class to paint it .
-*              and copy function - return a new object with copy of the object we wanted to create.
+functions  : 
+             >  get key: - return the uniqe id that relative to the specific Node .
+>               get and set Location- return and set new point3D of the Node.
+>               get and set weight - return and set weight value to Node.
+>               get and set info - return and set ,an info , our info is used to get the previous node
+>               get and set tag - return and set tag. we used it for the gui class to paint it .
+>               and copy function - return a new object with copy of the object we wanted to create.
