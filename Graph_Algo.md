@@ -18,4 +18,4 @@ This class repressents number of operations that can be executed on graph(its fi
 
 7)shortestPath - return the list of  nodes we have visited on them ,when we executed the shortest path between 2 nodes
 
-8)TSP - we are assuming here the grpah is high graph - and reutrn the most shortest path by the given list we need to visist them  (list of nodes)on the graph from each node to another.
+8)TSP - we are assuming here the grpah is high graph - and reutrn the most shortest path by the given list we need to visist them on the graph from each node to another.
