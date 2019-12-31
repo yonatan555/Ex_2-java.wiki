@@ -1,4 +1,4 @@
-we have created a graph that paint and execute functions we have done ,at graph algo.
+we have created a class that paint and execute functions we have done ,at graph algo.
 
 
 
